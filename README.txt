@@ -1,4 +1,4 @@
-OPERATION SALVAGE - USA 5 LAN TEST
+OPERATION SALVAGE - LAN PLAYTEST
 ==================================
 Windows x64 / Vulkan. Private experimental co-op playtest.
 
@@ -16,10 +16,9 @@ No divergent save files, unrelated files, or credentials are requested or sent.
    folder if not automatically found. It launches borderless fullscreen and makes a
    separate settings profile; the original installation is not modified.
 3. Connect all computers to the same LAN (or a suitable LAN VPN).
-4. Choose Multiplayer > Network. One player creates the game; USA 5,
-   three human slots (including the host), and a Brutal enemy
-   are configured automatically. The host can select USA, China or GLA
-   in the enemy army dropdown; the opponent remains Brutal.
+4. Choose Multiplayer > Network. The host can select USA 5, China 4,
+   GLA 5 or China 5. The lobby starts on USA 5 with three human slots
+   and one Brutal enemy. The host can choose USA, China or GLA as the enemy.
 5. Each of 1-3 human players selects ONE different hero: Colonel Burton, Black Lotus,
    or Jarmen Kell. Human and enemy teams are assigned automatically.
 6. Accept and start. Starting cash is locked at zero, superweapons are disabled (both lobby controls hidden),
@@ -101,3 +100,7 @@ the game to the public internet. LAN/VPN discovery depends on your network.
 The player archive contains only the engine binary, launcher, original title
 art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
+
+China 4 opens with a Battle Bus dropping the heroes west of the road.
+Corresponding source (revision 73fd409913ecf4b20b9ede7d65b22eb028f35b44):
+https://raw.githubusercontent.com/GITitdoneboi/Operation-Salvage/620e12b7e8bcf09d9888b7ca461335514c2e8147/Operation-Salvage-Source-73fd409913ecf4b20b9ede7d65b22eb028f35b44.zip
