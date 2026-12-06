@@ -104,5 +104,9 @@ with the same source revision.
 China 4 opens with a Battle Bus dropping the heroes west of the road.
 
 China 4 uses the larger boundary with three extra supply docks, a northeastern radar station, and 18 starting patrols. USA 5 opens with a hovercraft landing at the refinery pier.
-Corresponding source (revision a9485b8a09db481938513bb9a1aaa51f5c61dda4):
-https://raw.githubusercontent.com/GITitdoneboi/Operation-Salvage/1f980f76d00aa6f21e3a98e2fb82fbbb56b2b0d8/Operation-Salvage-Source-a9485b8a09db481938513bb9a1aaa51f5c61dda4.zip
+Iron Gorge opens with a helicopter rappel, and its farm lanes have two dedicated patrol routes.
+Road patrol caps scale up to ten units by route length. Bridge crossings have one scout each.
+Surplus troops form hero search groups, and expansion dozers get travel time based on distance.
+
+Corresponding source (revision 3ab28a0702f5300ae738059806fa32399a5b4734):
+https://raw.githubusercontent.com/GITitdoneboi/Operation-Salvage/93b2bcc8ce842a7de8219db3734a7bd2d529c851/Operation-Salvage-Source-3ab28a0702f5300ae738059806fa32399a5b4734.zip
