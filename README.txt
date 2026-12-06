@@ -102,5 +102,7 @@ art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
 
 China 4 opens with a Battle Bus dropping the heroes west of the road.
-Corresponding source (revision 73fd409913ecf4b20b9ede7d65b22eb028f35b44):
-https://raw.githubusercontent.com/GITitdoneboi/Operation-Salvage/620e12b7e8bcf09d9888b7ca461335514c2e8147/Operation-Salvage-Source-73fd409913ecf4b20b9ede7d65b22eb028f35b44.zip
+
+China 4 uses the larger boundary with three extra supply docks, a northeastern radar station, and 18 starting patrols. USA 5 opens with a hovercraft landing at the refinery pier.
+Corresponding source (revision a9485b8a09db481938513bb9a1aaa51f5c61dda4):
+https://raw.githubusercontent.com/GITitdoneboi/Operation-Salvage/1f980f76d00aa6f21e3a98e2fb82fbbb56b2b0d8/Operation-Salvage-Source-a9485b8a09db481938513bb9a1aaa51f5c61dda4.zip
