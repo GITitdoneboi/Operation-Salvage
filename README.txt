@@ -100,13 +100,3 @@ the game to the public internet. LAN/VPN discovery depends on your network.
 The player archive contains only the engine binary, launcher, original title
 art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
-
-China 4 opens with a Battle Bus dropping the heroes west of the road.
-
-China 4 uses the larger boundary with three extra supply docks, a northeastern radar station, and 18 starting patrols. USA 5 opens with a hovercraft landing at the refinery pier.
-Iron Gorge opens with a helicopter rappel, and its farm lanes have two dedicated patrol routes.
-Road patrol caps scale up to ten units by route length. Bridge crossings have one scout each.
-Surplus troops form hero search groups, and expansion dozers get travel time based on distance.
-
-Corresponding source (revision 3ab28a0702f5300ae738059806fa32399a5b4734):
-https://raw.githubusercontent.com/GITitdoneboi/Operation-Salvage/93b2bcc8ce842a7de8219db3734a7bd2d529c851/Operation-Salvage-Source-3ab28a0702f5300ae738059806fa32399a5b4734.zip
