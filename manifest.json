@@ -1,5 +1,5 @@
 {
-    "sourceRevision":  "91307ff62d0a5f0f1bd95f3c387ecfc95e11d3ea",
+    "sourceRevision":  "0589f23424e52004ac72ade497b764dfdf881cd1",
     "maps":  [
                  "USA05",
                  "CHI04",
@@ -8,7 +8,7 @@
              ],
     "files":  {
                   "Find-ZeroHour.ps1":  "E205FB68306BFE4642A722A2362BC9B1FEFF5E103EA3FE245C4225BBD753C1E0",
-                  "generalszh-salvage-lan.exe":  "454335408B6B71755A1A2EF372B9DF454CD0D749EC63908562151653142BFB74",
+                  "generalszh-salvage-lan.exe":  "8CC172CF38C32098A2171B88BB2544EBEC25ACBDB9603E3BEBC3B09C7DB9784B",
                   "LICENSE.md":  "20E84AE14950E349CFD1FEC35C908744F67CF85430EA181FDECAC311D698A6E9",
                   "Play-Operation-Salvage.cmd":  "35A0CFDB20B5CEE3962058464E0C3D9A181BA0597B3B13552C64758A93CD6012",
                   "Play-Operation-Salvage.ps1":  "17522F986201B22D3AC8EC66697513BB6ED63064511525A7B3B930F1CB41C79A",
