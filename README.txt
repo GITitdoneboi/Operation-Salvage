@@ -29,6 +29,8 @@ No divergent save files, unrelated files, or credentials are requested or sent.
    On Iron Gorge, a native train enters the rail line every five minutes.
    Lotus building capture uses the opening capture animation segment; infantry
    and hero captures use the closing segment.
+   Jarmen Kell uses Driver Snipe normally once its Rank 2 unlock is available,
+   including while he is in an allied vehicle or garrison.
 6. Accept and start. Starting cash is locked at zero, superweapons are disabled (both lobby controls hidden),
    mismatch re-sync is enabled and the view height is 700 automatically.
    The host rejects duplicate heroes or an invalid roster.
