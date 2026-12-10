@@ -11,3 +11,8 @@ This branch distributes source archives for Operation Salvage player releases.
 
 - Archive: `Operation-Salvage-Source-219613aff11cd7c4c04032bd2f1eadac6404d548.zip`
 - Source revision: `219613aff11cd7c4c04032bd2f1eadac6404d548`
+
+## Jarmen vehicle charge default
+
+- Archive: `Operation-Salvage-Source-ae75d7452d70a24cfeda18e8c2c438c8312676fc.zip`
+- Source revision: `ae75d7452d70a24cfeda18e8c2c438c8312676fc`
