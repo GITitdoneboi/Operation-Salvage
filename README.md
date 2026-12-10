@@ -6,3 +6,8 @@ This branch distributes source archives for Operation Salvage player releases.
 
 - Archive: `Operation-Salvage-Source-2ff6d2e9c9241a2afb66723d93dbb02a3e9875b2.zip`
 - Source revision: `2ff6d2e9c9241a2afb66723d93dbb02a3e9875b2`
+
+## Iron Gorge factory exit fix
+
+- Archive: `Operation-Salvage-Source-219613aff11cd7c4c04032bd2f1eadac6404d548.zip`
+- Source revision: `219613aff11cd7c4c04032bd2f1eadac6404d548`
