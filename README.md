@@ -31,3 +31,9 @@ This branch distributes source archives for Operation Salvage player releases.
 
 - Archive: `Operation-Salvage-Source-69d8fbcaf3dcff416aa806470a3bd8b2175708e3.zip`
 - Source revision: `69d8fbcaf3dcff416aa806470a3bd8b2175708e3`
+
+## Vehicle targeting and timing fixes
+
+- Archive: `Operation-Salvage-Source-2ea3ef4c789f03a6305a5903a84a0be129b7af04.zip`
+- Source revision: `2ea3ef4c789f03a6305a5903a84a0be129b7af04`
+- Archive SHA-256: `82A05B42C0B7C397376618D6D4672397C13546B88F47C653CF52F59FBFBE3AF5`
