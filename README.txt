@@ -21,6 +21,7 @@ No divergent save files, unrelated files, or credentials are requested or sent.
    and one Brutal enemy. The host can choose USA, China or GLA as the enemy.
 5. Each of 1-3 human players selects ONE different hero: Colonel Burton, Black Lotus,
    or Jarmen Kell. Human and enemy teams are assigned automatically.
+   The host also has an Unlimited AI Money checkbox for challenge-mode matches.
 6. Accept and start. Starting cash is locked at zero, superweapons are disabled (both lobby controls hidden),
    mismatch re-sync is enabled and the view height is 700 automatically.
    The host rejects duplicate heroes or an invalid roster.
