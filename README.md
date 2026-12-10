@@ -21,3 +21,8 @@ This branch distributes source archives for Operation Salvage player releases.
 
 - Archive: `Operation-Salvage-Source-ed2ca93da4c78d4f6d623e8ca0a7ee61db824a57.zip`
 - Source revision: `ed2ca93da4c78d4f6d623e8ca0a7ee61db824a57`
+
+## Lotus capture animation split
+
+- Archive: `Operation-Salvage-Source-26e85bb9218b680defc71c0fc52259925c2f2959.zip`
+- Source revision: `26e85bb9218b680defc71c0fc52259925c2f2959`
