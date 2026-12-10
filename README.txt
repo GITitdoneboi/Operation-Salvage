@@ -24,6 +24,8 @@ No divergent save files, unrelated files, or credentials are requested or sent.
    The host also has an Unlimited AI Money checkbox for challenge-mode matches.
    AI expansion war factories now require a clear exit corridor and produced
    vehicles are repositioned if their queue point would overlap or face a cliff.
+   Jarmen Kell defaults right-click vehicle attacks to timed demolition charges
+   until Driver Snipe is unlocked.
 6. Accept and start. Starting cash is locked at zero, superweapons are disabled (both lobby controls hidden),
    mismatch re-sync is enabled and the view height is 700 automatically.
    The host rejects duplicate heroes or an invalid roster.
