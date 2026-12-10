@@ -26,3 +26,8 @@ This branch distributes source archives for Operation Salvage player releases.
 
 - Archive: `Operation-Salvage-Source-26e85bb9218b680defc71c0fc52259925c2f2959.zip`
 - Source revision: `26e85bb9218b680defc71c0fc52259925c2f2959`
+
+## Lotus capture and Jarmen snipe unlock
+
+- Archive: `Operation-Salvage-Source-69d8fbcaf3dcff416aa806470a3bd8b2175708e3.zip`
+- Source revision: `69d8fbcaf3dcff416aa806470a3bd8b2175708e3`
