@@ -90,10 +90,13 @@ No divergent save files, unrelated files, or credentials are requested or sent.
    must be on the results screen for the results-screen restart.
    Fog is disabled for human commanders during this preview only.
 
-With one human player, heroes have twice their normal maximum health. The first
-two incapacitations call free automatic helicopter rescues to the starting area.
-A rescue attempt is spent if the helicopter is lost or cannot complete its flight.
-The purchased extraction ability keeps its separate cooldown. Multiplayer is unchanged.
+With one human player, heroes have twice their normal maximum health. During the
+first ten minutes, each human commander gets two free automatic helicopter rescues
+to the starting area at half health. A helicopter lost or unable to complete its
+flight uses that rescue; rescues underway may finish after ten minutes. Purchased
+extraction keeps its separate cooldown. Crew Fire Rate increases an occupied allied
+vehicle's firing rate by 50%. Unlocked cooldown skills appear from the bottom of
+the right-hand quick-access bar.
 
 Salvage version 23 checkpoints cannot be loaded by this update.
 Start fresh matches with this version; earlier USA 5 checkpoints do not
