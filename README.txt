@@ -90,6 +90,11 @@ No divergent save files, unrelated files, or credentials are requested or sent.
    must be on the results screen for the results-screen restart.
    Fog is disabled for human commanders during this preview only.
 
+With one human player, heroes have twice their normal maximum health. The first
+two incapacitations call free automatic helicopter rescues to the starting area.
+A rescue attempt is spent if the helicopter is lost or cannot complete its flight.
+The purchased extraction ability keeps its separate cooldown. Multiplayer is unchanged.
+
 Salvage version 23 checkpoints cannot be loaded by this update.
 Start fresh matches with this version; earlier USA 5 checkpoints do not
 contain compatible crew and construction state. Recovery preserves the USA 5
