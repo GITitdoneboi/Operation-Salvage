@@ -26,6 +26,7 @@ No divergent save files, unrelated files, or credentials are requested or sent.
    vehicles are repositioned if their queue point would overlap or face a cliff.
    Jarmen Kell defaults right-click vehicle attacks to timed demolition charges
    until Driver Snipe is unlocked.
+   On Iron Gorge, a native train enters the rail line every five minutes.
 6. Accept and start. Starting cash is locked at zero, superweapons are disabled (both lobby controls hidden),
    mismatch re-sync is enabled and the view height is 700 automatically.
    The host rejects duplicate heroes or an invalid roster.
