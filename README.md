@@ -16,3 +16,8 @@ This branch distributes source archives for Operation Salvage player releases.
 
 - Archive: `Operation-Salvage-Source-ae75d7452d70a24cfeda18e8c2c438c8312676fc.zip`
 - Source revision: `ae75d7452d70a24cfeda18e8c2c438c8312676fc`
+
+## Jarmen charge and Iron Gorge train
+
+- Archive: `Operation-Salvage-Source-ed2ca93da4c78d4f6d623e8ca0a7ee61db824a57.zip`
+- Source revision: `ed2ca93da4c78d4f6d623e8ca0a7ee61db824a57`
