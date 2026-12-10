@@ -37,3 +37,9 @@ This branch distributes source archives for Operation Salvage player releases.
 - Archive: `Operation-Salvage-Source-2ea3ef4c789f03a6305a5903a84a0be129b7af04.zip`
 - Source revision: `2ea3ef4c789f03a6305a5903a84a0be129b7af04`
 - Archive SHA-256: `82A05B42C0B7C397376618D6D4672397C13546B88F47C653CF52F59FBFBE3AF5`
+
+## Solo helicopter rescues
+
+- Archive: `Operation-Salvage-Source-2b7dcbde89759cd07444a5eb34eef32b8af6b45b.zip`
+- Source revision: `2b7dcbde89759cd07444a5eb34eef32b8af6b45b`
+- Archive SHA-256: `6043AB8A7A687D235C62E1405D6981CE0F829790844EA62953BF43C16B28A346`
