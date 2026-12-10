@@ -21,6 +21,16 @@ No divergent save files, unrelated files, or credentials are requested or sent.
    and one Brutal enemy. The host can choose USA, China or GLA as the enemy.
 5. Each of 1-3 human players selects ONE different hero: Colonel Burton, Black Lotus,
    or Jarmen Kell. Human and enemy teams are assigned automatically.
+   The host also has an Unlimited AI Money checkbox for challenge-mode matches.
+   AI expansion war factories now require a clear exit corridor and produced
+   vehicles are repositioned if their queue point would overlap or face a cliff.
+   Jarmen Kell defaults right-click vehicle attacks to timed demolition charges
+   until Driver Snipe is unlocked.
+   On Iron Gorge, a native train enters the rail line every five minutes.
+   Lotus building capture uses the opening capture animation segment; infantry
+   and hero captures use the closing segment.
+   Jarmen Kell uses Driver Snipe normally once its Rank 2 unlock is available,
+   including while he is in an allied vehicle or garrison.
 6. Accept and start. Starting cash is locked at zero, superweapons are disabled (both lobby controls hidden),
    mismatch re-sync is enabled and the view height is 700 automatically.
    The host rejects duplicate heroes or an invalid roster.
@@ -80,6 +90,12 @@ No divergent save files, unrelated files, or credentials are requested or sent.
    must be on the results screen for the results-screen restart.
    Fog is disabled for human commanders during this preview only.
 
+With one human player, heroes have twice their normal maximum health. The first
+two incapacitations call free automatic helicopter rescues to the starting area.
+A rescue attempt is spent if the helicopter is lost or cannot complete its flight.
+The purchased extraction ability keeps its separate cooldown. Multiplayer is unchanged.
+
+Salvage version 23 checkpoints cannot be loaded by this update.
 Start fresh matches with this version; earlier USA 5 checkpoints do not
 contain compatible crew and construction state. Recovery preserves the USA 5
 scenario and patrol routes. Cosmetic GenericDebris is suppressed in this
