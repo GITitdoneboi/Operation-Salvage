@@ -67,3 +67,9 @@ This branch distributes source archives for Operation Salvage player releases.
 - Archive: `Operation-Salvage-Source-09ed19e3f10cf7bea7b0a7f8c1ffce2359f345cc.zip`
 - Source revision: `09ed19e3f10cf7bea7b0a7f8c1ffce2359f345cc`
 - Archive SHA-256: `1EC6D3193D4D9360133FAA54E81CC982699533B8F99C0F6DB858FD88AEBEA718`
+
+## Optional Solo Mode and garrison upgrades
+
+- Archive: `Operation-Salvage-Source-2db29d4b0fc734ea84b9d86fbc89ff2a08b23aa3.zip`
+- Source revision: `2db29d4b0fc734ea84b9d86fbc89ff2a08b23aa3`
+- Archive SHA-256: `0E36BDE3F1252A4FD5E9238155B276901A57881C797B3B67917DC2F7BA6C7EC6`
