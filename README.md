@@ -79,3 +79,9 @@ This branch distributes source archives for Operation Salvage player releases.
 - Archive: `Operation-Salvage-Source-cf74c2d5c3c6c3a699fa7217cdad9563988ef56a.zip`
 - Source revision: `cf74c2d5c3c6c3a699fa7217cdad9563988ef56a`
 - Archive SHA-256: `97D56DE64C294D289ED6CC4F19E2E1B493404FB0ADFCD20F85DF94810AEAF927`
+
+## Manual Driver Sniping fix
+
+- Archive: `Operation-Salvage-Source-fcce057a6f99a2db4460559dfb8829b940bce20c.zip`
+- Source revision: `fcce057a6f99a2db4460559dfb8829b940bce20c`
+- Archive SHA-256: `C79C0595FA2EA7E8152ADE75276D3850CE3E1F5F436374EF58F5594640F7239B`
