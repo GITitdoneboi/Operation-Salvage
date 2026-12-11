@@ -91,3 +91,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Archive: `Operation-Salvage-Source-e2959f4f112b639fe55175506e9b9e403dc2d777.zip`
 - Source revision: `e2959f4f112b639fe55175506e9b9e403dc2d777`
 - Archive SHA-256: `5CA2E9E088C1EE8A3116CC3CBFF917E7609DDBC5F4A2232B3DB3A5070790AF74`
+
+## Hero rank and Bomb Charge release
+
+- Gameplay base: `e2959f4f112b639fe55175506e9b9e403dc2d777`
+- Release head: `01517047ae508856bf9dccfbddbd368455ef8488`
+- Archive: `Operation-Salvage-Source-01517047ae508856bf9dccfbddbd368455ef8488.zip`
+- Archive SHA-256: `20CF0BC1C6074F54FDDC2C233DA9C66559B4BEF7AEB3ED869909E8581F39402A`
