@@ -104,3 +104,5 @@ the game to the public internet. LAN/VPN discovery depends on your network.
 The player archive contains only the engine binary, launcher, original title
 art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
+
+Salvage version 23 checkpoints cannot be loaded by this update.
