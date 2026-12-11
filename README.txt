@@ -98,6 +98,12 @@ extraction keeps its separate cooldown. Crew Fire Rate increases an occupied all
 vehicle's firing rate by 50%. Unlocked cooldown skills appear from the bottom of
 the right-hand quick-access bar.
 
+Jarmen's Sniper Frenzy unlocks at rank 3; each human commander can train Pathfinders
+at rank 5 in barracks that offer them, without a promotion point. Armed Burton and
+Jarmen can return fire at visible attackers from buildings and passenger-firing
+vehicles. Lotus's contained tranquilizer and firing from closed transports are
+not supported.
+
 Salvage version 23 checkpoints cannot be loaded by this update.
 Start fresh matches with this version; earlier USA 5 checkpoints do not
 contain compatible crew and construction state. Recovery preserves the USA 5
