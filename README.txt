@@ -103,8 +103,6 @@ at rank 5 in barracks that offer them, without a promotion point. Armed Burton a
 Jarmen can return fire at visible attackers from buildings and passenger-firing
 vehicles. Lotus's contained tranquilizer and firing from closed transports are
 not supported.
-Garrisoned infantry can now acquire visible, in-range attackers from available
-building firing points (other line-of-fire and range limits still apply).
 
 Salvage version 23 checkpoints cannot be loaded by this update.
 Start fresh matches with this version; earlier USA 5 checkpoints do not
@@ -127,3 +125,7 @@ the game to the public internet. LAN/VPN discovery depends on your network.
 The player archive contains only the engine binary, launcher, original title
 art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
+
+Optional Solo Mode is available for solo play.
+The Garrison Sniping upgrade is gated through rank progression; Jarmen's Sniper
+Frenzy remains unlocked at rank 3.
