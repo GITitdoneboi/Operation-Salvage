@@ -134,3 +134,7 @@ The Solo Mode lobby checkbox is horizontally aligned with its label and controls
 
 Manual Driver Sniping now preserves its selected vehicle target while active Anti-Tank
 Rounds remain the automatic vehicle-attack priority.
+
+Jarmen defaults to the Bomb Charge cursor/click against enemy buildings. Vehicles
+carrying a Salvage hero use reversible hero-rank parts for the vehicle's veterancy;
+auto-heal and toxin-tractor upgrade effects are not borrowed.
