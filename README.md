@@ -55,3 +55,9 @@ This branch distributes source archives for Operation Salvage player releases.
 - Archive: `Operation-Salvage-Source-41526a452992d549f16b7c5be7ace166d09a1772.zip`
 - Source revision: `41526a452992d549f16b7c5be7ace166d09a1772`
 - Archive SHA-256: `E67D9E5CDAB1E40EA8987995CBDBE65B0526547994FDE256F1A0F215FF3D546D`
+
+## Rank unlocks and garrison return fire
+
+- Archive: `Operation-Salvage-Source-81c3cf2fb9ea57bcee2fb0c0125f55690088cda4.zip`
+- Source revision: `81c3cf2fb9ea57bcee2fb0c0125f55690088cda4`
+- Archive SHA-256: `E038570B35458DDB2D63A2735AAE2411BA87D730BEF69CD4793DDF068E4C0AE2`
