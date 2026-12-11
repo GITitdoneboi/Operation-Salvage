@@ -61,3 +61,9 @@ This branch distributes source archives for Operation Salvage player releases.
 - Archive: `Operation-Salvage-Source-81c3cf2fb9ea57bcee2fb0c0125f55690088cda4.zip`
 - Source revision: `81c3cf2fb9ea57bcee2fb0c0125f55690088cda4`
 - Archive SHA-256: `E038570B35458DDB2D63A2735AAE2411BA87D730BEF69CD4793DDF068E4C0AE2`
+
+## Garrison target acquisition
+
+- Archive: `Operation-Salvage-Source-09ed19e3f10cf7bea7b0a7f8c1ffce2359f345cc.zip`
+- Source revision: `09ed19e3f10cf7bea7b0a7f8c1ffce2359f345cc`
+- Archive SHA-256: `1EC6D3193D4D9360133FAA54E81CC982699533B8F99C0F6DB858FD88AEBEA718`
