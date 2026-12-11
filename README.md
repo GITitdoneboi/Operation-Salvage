@@ -98,3 +98,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Release head: `01517047ae508856bf9dccfbddbd368455ef8488`
 - Archive: `Operation-Salvage-Source-01517047ae508856bf9dccfbddbd368455ef8488.zip`
 - Archive SHA-256: `20CF0BC1C6074F54FDDC2C233DA9C66559B4BEF7AEB3ED869909E8581F39402A`
+
+## Off-screen hovercraft insertion and exit
+
+- Base/release line: `01517047ae508856bf9dccfbddbd368455ef8488`
+- Source: `76aaf0b6fb9f70e32f93e41e1356807b411445a5`
+- Archive: `Operation-Salvage-Source-76aaf0b6fb9f70e32f93e41e1356807b411445a5.zip`
+- Archive SHA-256: `94338109452142F8B33992E3E9436019661955188ED0BCECE2EAD2E065E2FE04`
