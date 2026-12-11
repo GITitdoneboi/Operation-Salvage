@@ -105,7 +105,7 @@ The player archive contains only the engine binary, launcher, original title
 art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
 
-AI hovercraft hero insertion now starts and departs from the west map edge; arrive/depart windows are extended for off-screen travel. Edge distance and craft speed remain unverified; a slow craft may unload early.
+The solo free-rescue fix preserves two free rescue attempts, consumes only a rescue attempt when a flight is launched, and resets the free state for a new campaign. Native solo lobby flight QA remains unperformed.
 
 
 Salvage version 23 checkpoints cannot be loaded by this update.
