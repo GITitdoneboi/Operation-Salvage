@@ -131,3 +131,6 @@ The Garrison Sniping upgrade is gated through rank progression; Jarmen's Sniper
 Frenzy remains unlocked at rank 3.
 
 The Solo Mode lobby checkbox is horizontally aligned with its label and controls.
+
+Manual Driver Sniping now preserves its selected vehicle target while active Anti-Tank
+Rounds remain the automatic vehicle-attack priority.
