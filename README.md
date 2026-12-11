@@ -85,3 +85,9 @@ This branch distributes source archives for Operation Salvage player releases.
 - Archive: `Operation-Salvage-Source-fcce057a6f99a2db4460559dfb8829b940bce20c.zip`
 - Source revision: `fcce057a6f99a2db4460559dfb8829b940bce20c`
 - Archive SHA-256: `C79C0595FA2EA7E8152ADE75276D3850CE3E1F5F436374EF58F5594640F7239B`
+
+## Hero rank for carried vehicles
+
+- Archive: `Operation-Salvage-Source-e2959f4f112b639fe55175506e9b9e403dc2d777.zip`
+- Source revision: `e2959f4f112b639fe55175506e9b9e403dc2d777`
+- Archive SHA-256: `5CA2E9E088C1EE8A3116CC3CBFF917E7609DDBC5F4A2232B3DB3A5070790AF74`
