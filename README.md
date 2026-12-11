@@ -73,3 +73,9 @@ This branch distributes source archives for Operation Salvage player releases.
 - Archive: `Operation-Salvage-Source-2db29d4b0fc734ea84b9d86fbc89ff2a08b23aa3.zip`
 - Source revision: `2db29d4b0fc734ea84b9d86fbc89ff2a08b23aa3`
 - Archive SHA-256: `0E36BDE3F1252A4FD5E9238155B276901A57881C797B3B67917DC2F7BA6C7EC6`
+
+## Solo Mode lobby checkbox alignment
+
+- Archive: `Operation-Salvage-Source-cf74c2d5c3c6c3a699fa7217cdad9563988ef56a.zip`
+- Source revision: `cf74c2d5c3c6c3a699fa7217cdad9563988ef56a`
+- Archive SHA-256: `97D56DE64C294D289ED6CC4F19E2E1B493404FB0ADFCD20F85DF94810AEAF927`
