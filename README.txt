@@ -105,4 +105,4 @@ The player archive contains only the engine binary, launcher, original title
 art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
 
-VEHICLE SALVAGE CRATES: applicable native vehicle upgrades are randomized using the synchronized simulation RNG, excluding upgrades already owned. If no eligible native upgrade remains, existing non-vehicle Salvage crate behavior continues normally. GLA Bomb Trucks use biological payloads for Chemical/GC-Chemical variants and high-explosive payloads for normal/Demo variants. Real in-game crate collision and multiplayer/replay QA remains pending.
+INDEFINITE OPERATION SALVAGE CRATES: collectible Salvage crates remain in the Operation Salvage opening instead of timing out, so they can be collected later. Normal timed objects and ordinary matches are unchanged. Native in-game collection and long-match performance QA remain pending.
