@@ -105,13 +105,12 @@ The player archive contains only the engine binary, launcher, original title
 art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
 
-The solo free-rescue fix preserves two free rescue attempts, consumes only a rescue attempt when a flight is launched, and resets the free state for a new campaign. Native solo lobby flight QA remains unperformed.
+EXPERIMENTAL TELEMETRY LAUNCHER UPDATE
+1. Run Operation-Salvage-Setup.exe from this package once. Old installed launchers do not self-update their GUI. The setup replaces the launcher worker and GUI and preserves saved games, downloads and original Zero Hour files.
+2. Reopen the updated graphical launcher. It is not necessary to keep a running game open while updating it; close it before installation if the updater reports it is running.
+3. Check Enable diagnostics (experimental) before Play. The package Play script sets diagnostics only for that launch.
+4. Run python salvage_monitor.py in another PowerShell window. Session labels are unverified; use a private trusted machine only.
 
+EXPERIMENTAL LIMITATIONS: unauthenticated local UDP, unverified peer/session labels, incomplete diagnostic coverage, real-session determinism and recovery unverified. USA05 snapshot SC_ERROR was reproduced with telemetry disabled.
 
 Salvage version 23 checkpoints cannot be loaded by this update.
-
-EXPERIMENTAL: This package adds opt-in local UDP diagnostics and a standalone monitor.
-The telemetry prototype has unauthenticated loopback UDP, unverified peer/session labels, incomplete coverage, and unverified real-session determinism/recovery. USA05 snapshot SC_ERROR was reproduced with telemetry disabled.
-
-
-Start the game with GENERALS_SALVAGE_DIAGNOSTICS=1 and a shared GENERALS_SALVAGE_DIAGNOSTICS_SESSION label. In another PowerShell window, run python .\salvage_monitor.py.
