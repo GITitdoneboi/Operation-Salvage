@@ -106,3 +106,5 @@ art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
 
 INDEFINITE OPERATION SALVAGE CRATES: collectible Salvage crates remain in the Operation Salvage opening instead of timing out, so they can be collected later. Normal timed objects and ordinary matches are unchanged. Native in-game collection and long-match performance QA remain pending.
+
+HARD-MODE ENEMY UNIT DIVERSIFICATION: Hard USA05 production can add weighted faction-native Avenger, Tomahawk and Pathfinder roles; Hard China can add Dragon and Overlord; Hard GLA can add Quad Cannon and Rocket Buggy. Native prerequisites, costs and build queues still apply, with at most two Avengers. Natural campaign completion, late completion and native in-game LAN production remain unverified.
