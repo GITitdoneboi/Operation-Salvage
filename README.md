@@ -166,3 +166,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Gameplay commit: `337e7e82468384119e04dd514f09f716a355b960`
 - Archive: `Operation-Salvage-Source-4409018025f478f4866ed4462a10a8f327e569dc.zip`
 - Archive SHA-256: `099D4AC7426E688580047AC069717FF71D78BAA9E2829E9AD3FE195711A3A632`
+
+## Expert Pilot promotion label
+
+- Source: `32a5eedbacce58ed94ea5fc3c5c50501ad118a63`
+- Parent: `4409018025f478f4866ed4462a10a8f327e569dc`
+- Archive: `Operation-Salvage-Source-32a5eedbacce58ed94ea5fc3c5c50501ad118a63.zip`
+- Archive SHA-256: `973768AE882D469101071A73F9AE1B9CF5742E8DCBA77363895C250C348F06DB`
