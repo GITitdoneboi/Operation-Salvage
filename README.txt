@@ -114,3 +114,5 @@ EXPERIMENTAL TELEMETRY LAUNCHER UPDATE
 EXPERIMENTAL LIMITATIONS: unauthenticated local UDP, unverified peer/session labels, incomplete diagnostic coverage, real-session determinism and recovery unverified. USA05 snapshot SC_ERROR was reproduced with telemetry disabled.
 
 Salvage version 23 checkpoints cannot be loaded by this update.
+
+LAUNCHER SELF-UPDATE: Run Operation-Salvage-Setup.exe once to install the updated GUI and worker. The updated launcher checks for later launcher releases and notifies when a setup update is available. Existing installed launchers do not self-update GUI files before this first setup run.
