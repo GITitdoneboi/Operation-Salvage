@@ -109,3 +109,9 @@ The solo free-rescue fix preserves two free rescue attempts, consumes only a res
 
 
 Salvage version 23 checkpoints cannot be loaded by this update.
+
+EXPERIMENTAL: This package adds opt-in local UDP diagnostics and a standalone monitor.
+The telemetry prototype has unauthenticated loopback UDP, unverified peer/session labels, incomplete coverage, and unverified real-session determinism/recovery. USA05 snapshot SC_ERROR was reproduced with telemetry disabled.
+
+
+Start the game with GENERALS_SALVAGE_DIAGNOSTICS=1 and a shared GENERALS_SALVAGE_DIAGNOSTICS_SESSION label. In another PowerShell window, run python .\salvage_monitor.py.
