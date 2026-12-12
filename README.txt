@@ -104,17 +104,3 @@ the game to the public internet. LAN/VPN discovery depends on your network.
 The player archive contains only the engine binary, launcher, original title
 art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
-
-EXPERIMENTAL TELEMETRY LAUNCHER UPDATE
-1. Run Operation-Salvage-Setup.exe from this package once. Old installed launchers do not self-update their GUI. The setup replaces the launcher worker and GUI and preserves saved games, downloads and original Zero Hour files.
-2. Reopen the updated graphical launcher. It is not necessary to keep a running game open while updating it; close it before installation if the updater reports it is running.
-3. Check Enable diagnostics (experimental) before Play. The package Play script sets diagnostics only for that launch.
-4. Run python salvage_monitor.py in another PowerShell window. Session labels are unverified; use a private trusted machine only.
-
-EXPERIMENTAL LIMITATIONS: unauthenticated local UDP, unverified peer/session labels, incomplete diagnostic coverage, real-session determinism and recovery unverified. USA05 snapshot SC_ERROR was reproduced with telemetry disabled.
-
-Salvage version 23 checkpoints cannot be loaded by this update.
-
-LAUNCHER SELF-UPDATE: Run Operation-Salvage-Setup.exe once to install the updated GUI and worker. The updated launcher checks for later launcher releases and notifies when a setup update is available. Existing installed launchers do not self-update GUI files before this first setup run.
-
-LAUNCHER DIAGNOSTICS FIX: Updated Play-Operation-Salvage.ps1 supports -Diagnostics and the updated graphical launcher. The older 9a5a10a7 package could strip or reject the Diagnostics parameter; this package replaces that Play script. Existing launcher installations need only the updated setup if they do not already use this package; close any running game before setup.
