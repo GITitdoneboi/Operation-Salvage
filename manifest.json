@@ -1,6 +1,11 @@
 {
   "sourceRevision": "878392acb66e8ff9479071a118ec8a28d4c05eac",
-  "map": "USA05",
+  "maps": [
+    "USA05",
+    "CHI04",
+    "GLA05",
+    "CHI05"
+  ],
   "files": {
     "Find-ZeroHour.ps1": "E205FB68306BFE4642A722A2362BC9B1FEFF5E103EA3FE245C4225BBD753C1E0",
     "generalszh-salvage-lan.exe": "C661C96A8786BABAAF6AC9E9DEE5DBE0FE1B79D1B04DA591C176964ECEB406D0",
