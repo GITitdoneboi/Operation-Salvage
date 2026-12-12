@@ -104,3 +104,5 @@ the game to the public internet. LAN/VPN discovery depends on your network.
 The player archive contains only the engine binary, launcher, original title
 art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
+
+TRAFFIC RECORDER + DIAGNOSTICS: Checking Enable diagnostics (experimental) now enables both diagnostic streaming and the experimental traffic recorder. Unchecked enables neither. The recorder is incomplete and may affect performance/determinism; real production safety and coverage are unverified.
