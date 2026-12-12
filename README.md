@@ -118,3 +118,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Experimental source: `1aa0b4a52a2a92f58167a856914b06f079dcc6f3`
 - Archive: `Operation-Salvage-Source-1aa0b4a52a2a92f58167a856914b06f079dcc6f3.zip`
 - Archive SHA-256: `8925137F36FF20BA5BC2F5E605C6C5040D2FD80C4DD670FA3E63D22047D4B7B6`
+
+## Telemetry launcher diagnostics checkbox
+
+- Experimental base: `1aa0b4a52a2a92f58167a856914b06f079dcc6f3`
+- Launcher fix: `48025a5e3d258a6d43aa230380584913e9fcf2b6`
+- Archive: `Operation-Salvage-Source-48025a5e3d258a6d43aa230380584913e9fcf2b6.zip`
+- Archive SHA-256: `529391D56944818786C35FC416B0A2AF32FB4825CAA89EC6838F5D14119EE188`
