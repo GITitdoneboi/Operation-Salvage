@@ -116,3 +116,5 @@ EXPERIMENTAL LIMITATIONS: unauthenticated local UDP, unverified peer/session lab
 Salvage version 23 checkpoints cannot be loaded by this update.
 
 LAUNCHER SELF-UPDATE: Run Operation-Salvage-Setup.exe once to install the updated GUI and worker. The updated launcher checks for later launcher releases and notifies when a setup update is available. Existing installed launchers do not self-update GUI files before this first setup run.
+
+LAUNCHER DIAGNOSTICS FIX: Updated Play-Operation-Salvage.ps1 supports -Diagnostics and the updated graphical launcher. The older 9a5a10a7 package could strip or reject the Diagnostics parameter; this package replaces that Play script. Existing launcher installations need only the updated setup if they do not already use this package; close any running game before setup.
