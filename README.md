@@ -125,3 +125,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Launcher fix: `48025a5e3d258a6d43aa230380584913e9fcf2b6`
 - Archive: `Operation-Salvage-Source-48025a5e3d258a6d43aa230380584913e9fcf2b6.zip`
 - Archive SHA-256: `529391D56944818786C35FC416B0A2AF32FB4825CAA89EC6838F5D14119EE188`
+
+## Launcher self-update checks
+
+- Base launcher fix: `48025a5e3d258a6d43aa230380584913e9fcf2b6`
+- Source: `50d2a746225eeb67b0a632942292fcf8f8b6b6fb`
+- Archive: `Operation-Salvage-Source-50d2a746225eeb67b0a632942292fcf8f8b6b6fb.zip`
+- Archive SHA-256: `CF3EF2F60D052550E4E8682EAF20EB2A36B878C214A97FC4D51DB58781242E9B`
