@@ -106,3 +106,5 @@ art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
 
 TRAFFIC RECORDER + DIAGNOSTICS: Checking Enable diagnostics (experimental) now enables both diagnostic streaming and the experimental traffic recorder. Unchecked enables neither. The recorder is incomplete and may affect performance/determinism; real production safety and coverage are unverified.
+
+EXPERT PILOT AND VEHICLE CRATES: Expert Pilot retains field repair and adds 25% weapon range, damage and firing rate to occupied vehicles. Native vehicle-specific Salvage crates grant Humvee TOW missiles, Paladin composite armor (the Paladin laser remains native), Sentry Drone gunner, Scorpion rockets, buggy ammo, AP bullets, Bomb Truck high-explosive payloads or toxin biological payloads for toxin variants, Scud payload choices, Radar Van scan, Dragon black napalm, BattleMaster nuclear tanks, Overlord/Gattling cannon and Helix abilities. Real in-game crate collision QA remains pending.
