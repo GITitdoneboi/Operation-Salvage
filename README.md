@@ -187,3 +187,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Parent: `f121a0ffd9dae360e38528419546efac7f275c6b`
 - Archive: `Operation-Salvage-Source-fafc271f2ea8ebd367c617dce8c92bb937538e88.zip`
 - Archive SHA-256: `EDE9F62C9B74C312E31C0B96CE7AD9919B7C22322B4B282B933CF08D683B7753`
+
+## Hard-mode diversified enemy production
+
+- Source: `0d998028c8cb56d98b2fa16f8ebe9d54c76bd9cc`
+- Parent: `fafc271f2ea8ebd367c617dce8c92bb937538e88`
+- Archive: `Operation-Salvage-Source-0d998028c8cb56d98b2fa16f8ebe9d54c76bd9cc.zip`
+- Archive SHA-256: `8F1A85FDF674B6E50767F4FC3ABC80292BED419730D3CBBE6FC1128444880371`
