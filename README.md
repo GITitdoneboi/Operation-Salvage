@@ -159,3 +159,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Fix source: `dceaf5c5d3a5b1e1b3a4a6e0abe2d57a3b03b710`
 - Archive: `Operation-Salvage-Source-dceaf5c5d3a5b1e1b3a4a6e0abe2d57a3b03b710.zip`
 - Archive SHA-256: `55054D17A4A726FF599E7C081814AF81B8670509E37CB1830FB90B0FD65D1291`
+
+## Expert Pilot and native vehicle crate abilities
+
+- Source: `4409018025f478f4866ed4462a10a8f327e569dc`
+- Gameplay commit: `337e7e82468384119e04dd514f09f716a355b960`
+- Archive: `Operation-Salvage-Source-4409018025f478f4866ed4462a10a8f327e569dc.zip`
+- Archive SHA-256: `099D4AC7426E688580047AC069717FF71D78BAA9E2829E9AD3FE195711A3A632`
