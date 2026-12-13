@@ -201,3 +201,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Parent: `0d998028c8cb56d98b2fa16f8ebe9d54c76bd9cc`
 - Archive: `Operation-Salvage-Source-402ee49eadd18941eb66eaf85f1c8e0c502eb77a.zip`
 - Archive SHA-256: `43CC7457ABFCEF3234E706A2A45016F5D0B58821F1B8818C550DA3D88CD6F323`
+
+## Jarmen stealth exit follow-up
+
+- Source: `63d0316acb7219613b2e5be721e22449c8b3e598`
+- Parent: `402ee49eadd18941eb66eaf85f1c8e0c502eb77a`
+- Archive: `Operation-Salvage-Source-63d0316acb7219613b2e5be721e22449c8b3e598.zip`
+- Archive SHA-256: `8B89326F3E5430B0CB51EC47DFB79C3272E7084B199B111F3122F3843FF5B8B0`
