@@ -228,3 +228,9 @@ This branch distributes source archives for Operation Salvage player releases.
 - Parent: `65417dc7f34aff8069544732dccef338b025af06`
 - Archive: `Operation-Salvage-Source-eed6931d40f18c9a21634c94f637600fdf5564f6.zip`
 - Archive SHA-256: `2667632E8CF02FA91DBD2A813787B63877D3C62235411930DC8BE27C7E46D4CB`
+
+## Preserved vehicle crate pickups
+
+- Source: `cee48637d4a4687dbc0f3583a07bbacbb28322b4`
+- Archive: `Operation-Salvage-Source-cee48637d4a4687dbc0f3583a07bbacbb28322b4.zip`
+- Archive SHA-256: `2FFDD407A15E6AD870862AE741320D8A8819E32FA5C6BE4AECF1EBA12DB36881`
