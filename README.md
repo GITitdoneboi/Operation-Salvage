@@ -234,3 +234,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Source: `cee48637d4a4687dbc0f3583a07bbacbb28322b4`
 - Archive: `Operation-Salvage-Source-cee48637d4a4687dbc0f3583a07bbacbb28322b4.zip`
 - Archive SHA-256: `2FFDD407A15E6AD870862AE741320D8A8819E32FA5C6BE4AECF1EBA12DB36881`
+
+## Vehicle crate speed and chevron layout
+
+- Source: `41cfa5c9cc1b0f65328418cdb949951a07370c50`
+- Parent: `cee48637d4a4687dbc0f3583a07bbacbb28322b4`
+- Archive: `Operation-Salvage-Source-41cfa5c9cc1b0f65328418cdb949951a07370c50.zip`
+- Archive SHA-256: `912547763BA4F656BCF6A009FC4AC022BD356146680AC46FE1B6DC24206C0768`
