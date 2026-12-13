@@ -214,3 +214,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Source: `c0e28afe4444cc8281f14c3dd5cae1421638bb19`
 - Archive: `Operation-Salvage-Source-c0e28afe4444cc8281f14c3dd5cae1421638bb19.zip`
 - Archive SHA-256: `D1795DF207E055D8435FC497CC1E288F5A4075A3946112073EAC1D5AE27C7064`
+
+## Combined Paladin and actual-crate persistence fix
+
+- Source: `65417dc7f34aff8069544732dccef338b025af06`
+- Parent/live Paladin base: `c0e28afe4444cc8281f14c3dd5cae1421638bb19`
+- Archive: `Operation-Salvage-Source-65417dc7f34aff8069544732dccef338b025af06.zip`
+- Archive SHA-256: `22F6B46EC499F6D97F9AA119CD1391A3FBC9E7491B3D2AD915CC1840EE5E4C79`
