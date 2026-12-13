@@ -112,3 +112,5 @@ HARD-MODE ENEMY UNIT DIVERSIFICATION: Hard USA05 production can add weighted fac
 HERO STEALTH ON EXIT: eligible Lotus and Kell heroes retain active stealth when exiting a friendly building or vehicle if they are not detected, firing or using an ability. Burton and other non-stealth heroes are unaffected. Native visual/detection QA remains pending.
 
 JARMEN STEALTH EXIT FOLLOW-UP: Jarmen, Lotus and Kell clear stale detected state and restore eligible stealth when exiting friendly buildings or vehicles. Active detectors, firing, abilities or damage can prevent or reveal stealth. A real enemy detector may take until the next scan frame to re-detect Jarmen. Native in-game scan timing and crushing behavior remain unverified.
+
+PALADIN RARITY: Hard-mode USA production uses fewer Paladins, about 3 Paladins versus 7 Crusaders in the seeded fixture. Missing science prerequisites fall back to Crusaders. Native in-game production, fallback completion and multiplayer/replay behavior remain unverified.
