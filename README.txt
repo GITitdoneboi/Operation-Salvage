@@ -108,3 +108,5 @@ with the same source revision.
 JARMEN GARRISON TARGETING: Jarmen retains the garrison-retarget behavior while Driver Snipe reloads. Simulated-LAN matrix and standalone vehicle/building cases passed. Real UI/LAN and multiplayer determinism remain unverified; live incident snipe state and scan timing are unknown. The ray-tracing experimental work is not included.
 
 VEHICLE CRATE PICKUP: stacking vehicle-crate bonuses and native armor/drone upgrades preserve their serialized state after save/load; visual chevrons remain visual-only. Direct pickup test passed. Standalone/replay/CRC and visual chevrons remain unverified on this exact commit.
+
+VEHICLE CRATE STACKS: each applicable crate pickup adds 10% damage and 10% firing rate plus 1% multiplicative movement speed. Visual chevrons form horizontal columns of three. No in-game visual or speed verification was performed for this exact target commit.
