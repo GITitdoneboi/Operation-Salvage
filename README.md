@@ -208,3 +208,9 @@ This branch distributes source archives for Operation Salvage player releases.
 - Parent: `402ee49eadd18941eb66eaf85f1c8e0c502eb77a`
 - Archive: `Operation-Salvage-Source-63d0316acb7219613b2e5be721e22449c8b3e598.zip`
 - Archive SHA-256: `8B89326F3E5430B0CB51EC47DFB79C3272E7084B199B111F3122F3843FF5B8B0`
+
+## Paladin rarity and AI production fallback
+
+- Source: `c0e28afe4444cc8281f14c3dd5cae1421638bb19`
+- Archive: `Operation-Salvage-Source-c0e28afe4444cc8281f14c3dd5cae1421638bb19.zip`
+- Archive SHA-256: `D1795DF207E055D8435FC497CC1E288F5A4075A3946112073EAC1D5AE27C7064`
