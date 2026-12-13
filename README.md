@@ -221,3 +221,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Parent/live Paladin base: `c0e28afe4444cc8281f14c3dd5cae1421638bb19`
 - Archive: `Operation-Salvage-Source-65417dc7f34aff8069544732dccef338b025af06.zip`
 - Archive SHA-256: `22F6B46EC499F6D97F9AA119CD1391A3FBC9E7491B3D2AD915CC1840EE5E4C79`
+
+## Jarmen garrison targeting during snipe reload
+
+- Source: `eed6931d40f18c9a21634c94f637600fdf5564f6`
+- Parent: `65417dc7f34aff8069544732dccef338b025af06`
+- Archive: `Operation-Salvage-Source-eed6931d40f18c9a21634c94f637600fdf5564f6.zip`
+- Archive SHA-256: `2667632E8CF02FA91DBD2A813787B63877D3C62235411930DC8BE27C7E46D4CB`
