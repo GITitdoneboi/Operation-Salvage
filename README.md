@@ -194,3 +194,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Parent: `fafc271f2ea8ebd367c617dce8c92bb937538e88`
 - Archive: `Operation-Salvage-Source-0d998028c8cb56d98b2fa16f8ebe9d54c76bd9cc.zip`
 - Archive SHA-256: `8F1A85FDF674B6E50767F4FC3ABC80292BED419730D3CBBE6FC1128444880371`
+
+## Salvage hero stealth on exit
+
+- Source: `402ee49eadd18941eb66eaf85f1c8e0c502eb77a`
+- Parent: `0d998028c8cb56d98b2fa16f8ebe9d54c76bd9cc`
+- Archive: `Operation-Salvage-Source-402ee49eadd18941eb66eaf85f1c8e0c502eb77a.zip`
+- Archive SHA-256: `43CC7457ABFCEF3234E706A2A45016F5D0B58821F1B8818C550DA3D88CD6F323`
