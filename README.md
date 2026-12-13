@@ -248,3 +248,10 @@ This branch distributes source archives for Operation Salvage player releases.
 - Parent: `41cfa5c9cc1b0f65328418cdb949951a07370c50`
 - Archive: `Operation-Salvage-Source-5b734689a8e1b618b9f0a94f61e25b045284bb24.zip`
 - Archive SHA-256: `566A9971305B185D144680712569A9A7A1C205D6744678C1D2FEB0ABDB544821`
+
+## Original veterancy chevron sprites
+
+- Source: `a5aa6e908daaae9f45bd925c135ca0c080104728`
+- Parent: `5b734689a8e1b618b9f0a94f61e25b045284bb24`
+- Archive: `Operation-Salvage-Source-a5aa6e908daaae9f45bd925c135ca0c080104728.zip`
+- Archive SHA-256: `4B0DFFA1B262662EF39FC9A81E6F0240CA8F3D7C21C989B2644673AF6C30470A`
