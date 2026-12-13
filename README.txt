@@ -114,3 +114,5 @@ HERO STEALTH ON EXIT: eligible Lotus and Kell heroes retain active stealth when 
 JARMEN STEALTH EXIT FOLLOW-UP: Jarmen, Lotus and Kell clear stale detected state and restore eligible stealth when exiting friendly buildings or vehicles. Active detectors, firing, abilities or damage can prevent or reveal stealth. A real enemy detector may take until the next scan frame to re-detect Jarmen. Native in-game scan timing and crushing behavior remain unverified.
 
 PALADIN RARITY: Hard-mode USA production uses fewer Paladins, about 3 Paladins versus 7 Crusaders in the seeded fixture. Missing science prerequisites fall back to Crusaders. Native in-game production, fallback completion and multiplayer/replay behavior remain unverified.
+
+COMBINED CRATE FIX: Operation Salvage now preserves the actual SalvageCrate template as well as KINDOF_CRATE objects, preventing 30-35 second timed deletion while construction/save-load state is handled. The Paladin rarity change remains included. Ordinary matches and normal timed objects remain unchanged. Native long-match collection/performance QA remains pending.
