@@ -105,14 +105,4 @@ The player archive contains only the engine binary, launcher, original title
 art, and license notices. Corresponding engine source is supplied separately
 with the same source revision.
 
-INDEFINITE OPERATION SALVAGE CRATES: collectible Salvage crates remain in the Operation Salvage opening instead of timing out, so they can be collected later. Normal timed objects and ordinary matches are unchanged. Native in-game collection and long-match performance QA remain pending.
-
-HARD-MODE ENEMY UNIT DIVERSIFICATION: Hard USA05 production can add weighted faction-native Avenger, Tomahawk and Pathfinder roles; Hard China can add Dragon and Overlord; Hard GLA can add Quad Cannon and Rocket Buggy. Native prerequisites, costs and build queues still apply, with at most two Avengers. Natural campaign completion, late completion and native in-game LAN production remain unverified.
-
-HERO STEALTH ON EXIT: eligible Lotus and Kell heroes retain active stealth when exiting a friendly building or vehicle if they are not detected, firing or using an ability. Burton and other non-stealth heroes are unaffected. Native visual/detection QA remains pending.
-
-JARMEN STEALTH EXIT FOLLOW-UP: Jarmen, Lotus and Kell clear stale detected state and restore eligible stealth when exiting friendly buildings or vehicles. Active detectors, firing, abilities or damage can prevent or reveal stealth. A real enemy detector may take until the next scan frame to re-detect Jarmen. Native in-game scan timing and crushing behavior remain unverified.
-
-PALADIN RARITY: Hard-mode USA production uses fewer Paladins, about 3 Paladins versus 7 Crusaders in the seeded fixture. Missing science prerequisites fall back to Crusaders. Native in-game production, fallback completion and multiplayer/replay behavior remain unverified.
-
-COMBINED CRATE FIX: Operation Salvage now preserves the actual SalvageCrate template as well as KINDOF_CRATE objects, preventing 30-35 second timed deletion while construction/save-load state is handled. The Paladin rarity change remains included. Ordinary matches and normal timed objects remain unchanged. Native long-match collection/performance QA remains pending.
+JARMEN GARRISON TARGETING: Jarmen retains the garrison-retarget behavior while Driver Snipe reloads. Simulated-LAN matrix and standalone vehicle/building cases passed. Real UI/LAN and multiplayer determinism remain unverified; live incident snipe state and scan timing are unknown. The ray-tracing experimental work is not included.
