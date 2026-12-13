@@ -108,3 +108,5 @@ with the same source revision.
 INDEFINITE OPERATION SALVAGE CRATES: collectible Salvage crates remain in the Operation Salvage opening instead of timing out, so they can be collected later. Normal timed objects and ordinary matches are unchanged. Native in-game collection and long-match performance QA remain pending.
 
 HARD-MODE ENEMY UNIT DIVERSIFICATION: Hard USA05 production can add weighted faction-native Avenger, Tomahawk and Pathfinder roles; Hard China can add Dragon and Overlord; Hard GLA can add Quad Cannon and Rocket Buggy. Native prerequisites, costs and build queues still apply, with at most two Avengers. Natural campaign completion, late completion and native in-game LAN production remain unverified.
+
+HERO STEALTH ON EXIT: eligible Lotus and Kell heroes retain active stealth when exiting a friendly building or vehicle if they are not detected, firing or using an ability. Burton and other non-stealth heroes are unaffected. Native visual/detection QA remains pending.
