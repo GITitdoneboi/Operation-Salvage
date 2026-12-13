@@ -255,3 +255,9 @@ This branch distributes source archives for Operation Salvage player releases.
 - Parent: `5b734689a8e1b618b9f0a94f61e25b045284bb24`
 - Archive: `Operation-Salvage-Source-a5aa6e908daaae9f45bd925c135ca0c080104728.zip`
 - Archive SHA-256: `4B0DFFA1B262662EF39FC9A81E6F0240CA8F3D7C21C989B2644673AF6C30470A`
+
+## Shoes and vehicle crate health
+
+- Source: `74376570e37a9ef4e497888685b0ea5da51e0e83`
+- Archive: `Operation-Salvage-Source-74376570e37a9ef4e497888685b0ea5da51e0e83.zip`
+- Archive SHA-256: `02F35E015454359DECDFC7FB889A601CED0FDECFF56F9B7D8C4FB7B0327DF0AE`
