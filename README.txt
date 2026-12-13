@@ -112,3 +112,5 @@ VEHICLE CRATE PICKUP: stacking vehicle-crate bonuses and native armor/drone upgr
 VEHICLE CRATE STACKS: each applicable crate pickup adds 10% damage and 10% firing rate plus 1% multiplicative movement speed. Visual chevrons form horizontal columns of three. No in-game visual or speed verification was performed for this exact target commit.
 
 COMPACT CRATE CHEVRONS: vehicle crate stacks use one compact native SCVeter1 image per crate in tightly stacked columns of three. Bonuses and veterancy are unchanged. In-game visual confirmation remains pending.
+
+VETERANCY CHEVRONS: native SCVeter1/2/3 sprites show one/two/three crate indicators per column. These are separate from true vehicle veterancy. In-game visual confirmation remains pending.
